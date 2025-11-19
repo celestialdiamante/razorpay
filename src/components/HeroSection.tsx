@@ -102,14 +102,14 @@ export default function HeroSection() {
                   alt={`slide-${s.id}`}
                   width={360}
                   height={480}
-                  className="absolute h-80 lg:h-full bottom-0 -left-10 lg:right-22 object-contain drop-shadow-xl -z-10"
+                  className="absolute h-80 lg:h-full bottom-0 right-10 lg:right-22 object-contain drop-shadow-xl -z-10"
                 />
                 <Image
                   src={s.portrait}
                   alt="founder portrait"
                   width={320}
                   height={480}
-                  className="absolute lg:h-[400px] object-contain lg:object-cover bottom-0 left-0 lg:right-22 drop-shadow-xl -z-40"
+                  className="absolute lg:h-[400px] object-contain lg:object-cover bottom-0 right-0 lg:right-22 drop-shadow-xl -z-40"
                 />
               </div>
             </div>
