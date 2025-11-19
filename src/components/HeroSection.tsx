@@ -66,7 +66,7 @@ export default function HeroSection() {
           itemClass="carousel-item"
         >
           {slides.map((s) => (
-            <div key={s.id} className="flex-col md:flex-row lg:flex-row items-center justify-center h-[700px] lg:h-[400px] gap-8 ">
+            <div key={s.id} className="flex-col md:flex-row lg:flex-row items-center justify-center h-[600px] lg:h-[400px] gap-8 ">
               <div className="w-full lg:w-7/12">
                 <h1 className="text-2xl md:text-3xl lg:text-5xl font-medium leading-tight">
                   <span className="block text-blue-700">{s.titleTop}</span>
